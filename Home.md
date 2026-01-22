@@ -1,5 +1,6 @@
 [Tietosuojaseloste ohje](https://www.innowise.fi/fi/gdprn-mukainen-rekisteri-ja-tietosuojaselosteen-malli/)
-Palomuurit
+
+# Palomuurit
 Pääsyä Debian-palvelimelle rajoitetaan tietotekniikkapalveluiden ylläpitämän reunapalomuurin säännöillä. Tiivistetysti säännöt ovat seuraavat:
 
 Internet -> DEBIAN/NGINX:HTTPS
@@ -9,8 +10,8 @@ DEBIAN/NODE -> Internet/paikkatietopalvelin:HTTPS
 Muu liikenne -> DEBIAN estetty
 Palomuurisääntöjen toimivuutta testataan rakentamalla OPNsense-palomuuri.
 
-Kyberturvallisuuden ylläpitämien
+# Kyberturvallisuuden ylläpitämien
 Järjestelmästä laaditaan tietosisältöjä ja teknistä suojausta koskevat selosteet Rasekon hallintoa varten. Järjestelmään tehdään skannaus Nmap/Zenmap-sovelluksella ja dokumentoidaan tulokset.
 
-Tietosuojaseloste
+# Tietosuojaseloste
 Järjestelmälle laaditaan tietosuojaseloste.
