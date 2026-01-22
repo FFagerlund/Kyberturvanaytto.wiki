@@ -1,3 +1,5 @@
+# Linkitettyjä ohjeita
+
 [Tietosuojaseloste ohje](https://www.innowise.fi/fi/gdprn-mukainen-rekisteri-ja-tietosuojaselosteen-malli/)
 
 [Avoimet portit](https://serverfault.com/questions/357323/how-can-i-list-my-open-ports-on-debian)
@@ -6,7 +8,7 @@
 
 [OPNsense palomuuri sääntö ohjeet](https://docs.opnsense.org/manual/firewall.html)
 
-# Palomuurit
+## Palomuurit
 Pääsyä Debian-palvelimelle rajoitetaan tietotekniikkapalveluiden ylläpitämän reunapalomuurin säännöillä. Tiivistetysti säännöt ovat seuraavat:
 
 * Internet -> DEBIAN/NGINX:HTTPS
@@ -27,8 +29,8 @@ Satunnaiset portit estetty
 
 
 
-# Kyberturvallisuuden ylläpitämien
+## Kyberturvallisuuden ylläpitämien
 Järjestelmästä laaditaan tietosisältöjä ja teknistä suojausta koskevat selosteet Rasekon hallintoa varten. Järjestelmään tehdään skannaus Nmap/Zenmap-sovelluksella ja dokumentoidaan tulokset.
 
-# Tietosuojaseloste
+## Tietosuojaseloste
 Järjestelmälle laaditaan tietosuojaseloste.
