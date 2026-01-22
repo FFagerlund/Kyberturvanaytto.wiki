@@ -4,6 +4,8 @@
 
 [Debian palomuuri ohje](https://wiki.debian.org/DebianFirewall)
 
+[OPNsense palomuuri sääntö ohjeet](https://docs.opnsense.org/manual/firewall.html)
+
 # Palomuurit
 Pääsyä Debian-palvelimelle rajoitetaan tietotekniikkapalveluiden ylläpitämän reunapalomuurin säännöillä. Tiivistetysti säännöt ovat seuraavat:
 
