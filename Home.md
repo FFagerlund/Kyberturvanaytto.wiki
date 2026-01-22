@@ -11,6 +11,8 @@ Internet -> DEBIAN/NGINX:HTTPS
 
 Port 443 HTTPS
 Port 80 HTTP
+Port 5432 PostgreSQL
+Port 22
 
 Sisäverkko -> DEBIAN/PostgreSQL:5432
 Kaikki -> DEBIAN/SSH
