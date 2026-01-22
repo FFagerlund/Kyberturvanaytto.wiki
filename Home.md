@@ -1,5 +1,8 @@
 [Tietosuojaseloste ohje](https://www.innowise.fi/fi/gdprn-mukainen-rekisteri-ja-tietosuojaselosteen-malli/)
 
+
+[Debian palomuuri ohje](https://wiki.debian.org/DebianFirewall)
+
 # Palomuurit
 Pääsyä Debian-palvelimelle rajoitetaan tietotekniikkapalveluiden ylläpitämän reunapalomuurin säännöillä. Tiivistetysti säännöt ovat seuraavat:
 
