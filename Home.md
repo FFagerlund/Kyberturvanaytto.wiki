@@ -1,6 +1,8 @@
 Maaliskuun puolessa välissä täytyy olla valmista
 # Linkitettyjä ohjeita
 
+https://raseko-my.sharepoint.com/personal/47360_edu_raseko_fi/Documents/Tietosuojaseloste.docx?web=1
+
 [Tietosuojaseloste ohje](https://www.innowise.fi/fi/gdprn-mukainen-rekisteri-ja-tietosuojaselosteen-malli/)
 
 [Avoimet portit](https://serverfault.com/questions/357323/how-can-i-list-my-open-ports-on-debian)
