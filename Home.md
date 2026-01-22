@@ -8,6 +8,7 @@
 
 [OPNsense palomuuri sääntö ohjeet](https://docs.opnsense.org/manual/firewall.html)
 [Noobit koittaa palomuuri asetuksia](https://www.reddit.com/r/opnsense/comments/1i86bnf/firewall_rules_for_noobs/)
+[Ohjeet OPNsense palomuuriin](https://homenetworkguy.com/how-to/firewall-rules-cheat-sheet/)
 
 ## Palomuurit
 Pääsyä Debian-palvelimelle rajoitetaan tietotekniikkapalveluiden ylläpitämän reunapalomuurin säännöillä. Tiivistetysti säännöt ovat seuraavat:
