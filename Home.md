@@ -8,6 +8,8 @@
 Pääsyä Debian-palvelimelle rajoitetaan tietotekniikkapalveluiden ylläpitämän reunapalomuurin säännöillä. Tiivistetysti säännöt ovat seuraavat:
 
 Internet -> DEBIAN/NGINX:HTTPS
+TCP port 443 is the standard, default port for TCP port 443 is the standard, default port for [HTTPS]
+
 Sisäverkko -> DEBIAN/PostgreSQL:5432
 Kaikki -> DEBIAN/SSH
 DEBIAN/NODE -> Internet/paikkatietopalvelin:HTTPS
