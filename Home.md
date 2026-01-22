@@ -7,7 +7,9 @@
 [Debian palomuuri ohje](https://wiki.debian.org/DebianFirewall)
 
 [OPNsense palomuuri sääntö ohjeet](https://docs.opnsense.org/manual/firewall.html)
+
 [Noobit koittaa palomuuri asetuksia](https://www.reddit.com/r/opnsense/comments/1i86bnf/firewall_rules_for_noobs/)
+
 [Ohjeet OPNsense palomuuriin](https://homenetworkguy.com/how-to/firewall-rules-cheat-sheet/)
 
 ## Palomuurit
