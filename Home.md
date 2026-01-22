@@ -9,10 +9,12 @@ P채채sy채 Debian-palvelimelle rajoitetaan tietotekniikkapalveluiden yll채pit채m�
 
 Internet -> DEBIAN/NGINX:HTTPS
 
+`
 Port 443 HTTPS
 Port 80 HTTP
 Port 5432 PostgreSQL
 Port 22
+`
 
 Sis채verkko -> DEBIAN/PostgreSQL:5432
 Kaikki -> DEBIAN/SSH
