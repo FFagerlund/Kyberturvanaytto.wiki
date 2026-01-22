@@ -7,15 +7,11 @@
 # Palomuurit
 Pääsyä Debian-palvelimelle rajoitetaan tietotekniikkapalveluiden ylläpitämän reunapalomuurin säännöillä. Tiivistetysti säännöt ovat seuraavat:
 
-Internet -> DEBIAN/NGINX:HTTPS
-
-Sisäverkko -> DEBIAN/PostgreSQL:5432
-
-Kaikki -> DEBIAN/SSH
-
-DEBIAN/NODE -> Internet/paikkatietopalvelin:HTTPS
-
-Muu liikenne -> DEBIAN estetty
+* Internet -> DEBIAN/NGINX:HTTPS
+* Sisäverkko -> DEBIAN/PostgreSQL:5432
+* Kaikki -> DEBIAN/SSH
+* DEBIAN/NODE -> Internet/paikkatietopalvelin:HTTPS
+* Muu liikenne -> DEBIAN estetty
 
 
 Palomuurisääntöjen toimivuutta testataan rakentamalla OPNsense-palomuuri.
