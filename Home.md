@@ -1,5 +1,6 @@
 [Tietosuojaseloste ohje](https://www.innowise.fi/fi/gdprn-mukainen-rekisteri-ja-tietosuojaselosteen-malli/)
 
+[Avoimet portit](https://serverfault.com/questions/357323/how-can-i-list-my-open-ports-on-debian)
 
 [Debian palomuuri ohje](https://wiki.debian.org/DebianFirewall)
 
