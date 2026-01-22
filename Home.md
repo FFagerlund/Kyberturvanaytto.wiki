@@ -17,6 +17,10 @@ Pääsyä Debian-palvelimelle rajoitetaan tietotekniikkapalveluiden ylläpitäm�
 * DEBIAN/NODE -> Internet/paikkatietopalvelin:HTTPS
 * Muu liikenne -> DEBIAN estetty
 
+```
+192.168.231.80/24 Debian Testikone
+192.168.231.200   OPNSense
+```
 
 Palomuurisääntöjen toimivuutta testataan rakentamalla OPNsense-palomuuri.
 
