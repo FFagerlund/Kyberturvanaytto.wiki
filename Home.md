@@ -17,10 +17,10 @@ Pääsyä Debian-palvelimelle rajoitetaan tietotekniikkapalveluiden ylläpitäm�
 Palomuurisääntöjen toimivuutta testataan rakentamalla OPNsense-palomuuri.
 
 `
-Port 443 HTTPS
-Port 80 HTTP
+Port 443 HTTPS (Port 80 HTTP)
 Port 5432 PostgreSQL
 Port 22
+Satunnaiset portit estetty
 `
 
 
