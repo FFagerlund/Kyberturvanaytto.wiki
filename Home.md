@@ -31,6 +31,9 @@ Pääsyä Debian-palvelimelle rajoitetaan tietotekniikkapalveluiden ylläpitäm�
 
 Palomuurisääntöjen toimivuutta testataan rakentamalla OPNsense-palomuuri.
 
+
+Firewall/Rules/WAN
+
 ```
 Port 443 HTTPS (Port 80 HTTP)
 Action: Pass
@@ -53,6 +56,9 @@ Destination port: Any
 Description: Block other WAN traffic
 ```
 
+
+Firewall/Rules/LAN
+
 ```
 Port 5432 PostgreSQL
 Action: Pass
@@ -73,7 +79,14 @@ Port: 22
 Description: Allow SSH
 ```
 
-
+Firewall/Rules/Outbound
+```
+Action: Pass
+Source: 192.168.231.80
+Destination: Any
+Port: 443
+Description: Allow outbound HTTPS
+```
 
 ## Kyberturvallisuuden ylläpitämien
 Järjestelmästä laaditaan tietosisältöjä ja teknistä suojausta koskevat selosteet Rasekon hallintoa varten. Järjestelmään tehdään skannaus Nmap/Zenmap-sovelluksella ja dokumentoidaan tulokset.
