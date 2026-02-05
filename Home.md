@@ -33,6 +33,15 @@ Palomuurisääntöjen toimivuutta testataan rakentamalla OPNsense-palomuuri.
 
 ```
 Port 443 HTTPS (Port 80 HTTP)
+Action: pass
+Interface: WAN
+Protocol: TCP
+Source: Any
+Destination:
+Destination port 443
+Description: Allow HTTPS to Debian 
+```
+
 Port 5432 PostgreSQL
 Port 22
 Satunnaiset portit estetty
