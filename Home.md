@@ -98,4 +98,4 @@ Järjestelmästä laaditaan tietosisältöjä ja teknistä suojausta koskevat se
 ## Tietosuojaseloste
 Järjestelmälle laaditaan tietosuojaseloste.
 
-https://raseko-my.sharepoint.com/personal/47360_edu_raseko_fi/Documents/Tietosuojaseloste.docx?web=1
+(Tietosuojaseloste)[https://raseko-my.sharepoint.com/personal/47360_edu_raseko_fi/Documents/Tietosuojaseloste.docx?web=1]
