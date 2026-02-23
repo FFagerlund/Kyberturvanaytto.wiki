@@ -1,5 +1,6 @@
 Maaliskuun puolessa välissä täytyy olla valmista
 # Linkitettyjä ohjeita
+Pitää kysyä Vainiolta tietosuojaselostetta varten evästeistä ja automaattisista asennuksista.
 
 [Tietosuojaseloste ohje](https://www.innowise.fi/fi/gdprn-mukainen-rekisteri-ja-tietosuojaselosteen-malli/)
 
