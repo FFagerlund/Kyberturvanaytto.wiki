@@ -92,6 +92,8 @@ Description: Allow outbound HTTPS
 
 [Lisä ohje](https://www.techtarget.com/searchsecurity/feature/How-to-use-Nmap-to-scan-for-open-ports)
 
+[Lisä ohje](https://medium.com/@riteshs4hu/a-step-by-step-guide-to-nmap-scanning-for-beginners-45d00dd759f9)
+
 ```" A newbie can start out with a command as simple as nmap <target>"```
 
 Järjestelmästä laaditaan tietosisältöjä ja teknistä suojausta koskevat selosteet Rasekon hallintoa varten. Järjestelmään tehdään skannaus Nmap/Zenmap-sovelluksella ja dokumentoidaan tulokset.
