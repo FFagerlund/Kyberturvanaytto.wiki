@@ -97,6 +97,7 @@ Description: Allow outbound HTTPS
 ```" A newbie can start out with a command as simple as nmap <target>"```
 
 Järjestelmästä laaditaan tietosisältöjä ja teknistä suojausta koskevat selosteet Rasekon hallintoa varten. Järjestelmään tehdään skannaus Nmap/Zenmap-sovelluksella ja dokumentoidaan tulokset.
+<img width="980" height="650" alt="pythonw_9fGz6ETegb" src="https://github.com/user-attachments/assets/8c27652f-cfe6-44d5-8441-7dd97f9df035" />
 
 ## Tietosuojaseloste
 Järjestelmälle laaditaan tietosuojaseloste.
