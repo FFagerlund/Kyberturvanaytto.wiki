@@ -82,6 +82,7 @@ Description: Allow outbound HTTPS
 ```" A newbie can start out with a command as simple as nmap <target>"```
 
 Tehty skannaus Zenmapilla
+
 Kuva tuloksesta, vaikuttaisi siis toimivan 
 <img width="980" height="650" alt="pythonw_9fGz6ETegb" src="https://github.com/user-attachments/assets/8c27652f-cfe6-44d5-8441-7dd97f9df035" />
 
