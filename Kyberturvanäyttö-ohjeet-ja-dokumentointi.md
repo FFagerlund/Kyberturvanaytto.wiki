@@ -90,3 +90,6 @@ Kuva tuloksesta, vaikuttaisi siis toimivan
 Järjestelmälle laaditaan tietosuojaseloste.
 
 [Tietosuojaseloste](https://raseko-my.sharepoint.com/:w:/g/personal/47360_edu_raseko_fi/IQBifjqUsOWnQYUlt_ZKZMwiAcDdng0i5jjvPmA7KueKgto?e=NKqKJJ)
+
+
+[Powerpoint](https://raseko-my.sharepoint.com/:p:/r/personal/51585_edu_raseko_fi/_layouts/15/Doc.aspx?sourcedoc=%7BF34C2369-F6AB-42A9-8D16-57C4330BEA06%7D&file=Mit%C3%A4%20tehtiin.pptx&action=edit&mobileredirect=true&wdOrigin=APPHOME-WEB.DIRECT%2CAPPHOME-WEB.UNAUTH%2CAPPHOME-WEB.BANNER.UPLOAD&wdPreviousSession=9698f5b4-81d1-4bfe-8009-7f7514ef02b0&wdPreviousSessionSrc=AppHomeWeb&ct=1775717893985)
